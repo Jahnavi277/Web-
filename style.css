@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3cbcb;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.intro {
+    text-align: center;
+   
+}
+
+ul {
+    list-style-type: square;
+}
+
+li {
+    background-color: #f3cbcb;
+  
+   
+   
+}
+
+h2 {
+    color: #101010;
+}
+
+
+@media (max-width: 600px) {
+    body {
+        background-color: #e6f7ff;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    li {
+        margin: 10px 0;
+    }
+}
+
+#D{
+    width:300px;
+    height:340px;
+}
+#N{
+    width:300px;
+    height:340px;
+}
+#K{
+    width:300px;
+    height:340px;
+}
